@@ -1,0 +1,7 @@
+fastapi==0.104.1
+uvicorn==0.23.2
+numpy==1.23.5
+pandas==1.5.3
+anthropic==0.18.0  # Ensure this is exactly 0.18.0 or higher
+pydantic==2.4.2
+httpx==0.24.1
